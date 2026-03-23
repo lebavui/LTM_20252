@@ -1,0 +1,12 @@
+# Chặn tất cả các tệp ở thư mục gốc
+/*
+
+# Ngoại trừ các thư mục (để Git có thể quét vào bên trong)
+!/*/
+
+# Ngoại trừ các tệp có phần mở rộng (như .c, .cpp, .py, .md)
+!*.*
+
+# Ngoại trừ các tệp cấu hình quan trọng không có đuôi (nếu có)
+!Makefile
+!README
